@@ -14,11 +14,11 @@ and 1,000 without, the split behind the validation figures on the AWS
 Marketplace listing.
 
 [`assistants/houses.csv`](assistants/houses.csv) is a small synthetic table
-for trying Causilo from an assistant (https://docs.nums.world/assistants):
+for trying Causilo from an assistant (https://causilo.com/docs/assistants):
 60 houses, the last eight without a price. Attach it and ask the assistant
 to fill in the empty prices with Causilo.
 
-- Documentation: https://docs.nums.world/reference (hosted API; its row, column, cell and class limits also apply on SageMaker, its account quotas and rate limits do not)
+- Documentation: https://causilo.com/docs/reference (hosted API; its row, column, cell and class limits also apply on SageMaker, its account quotas and rate limits do not)
 - Technical report: https://arxiv.org/abs/2609.22866
 - Support: api@nums.world
 
